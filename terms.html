@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SonicHz · 用户协议 / Terms of Service</title>
+  <style>
+    :root {
+      --bg-top: #dcf0fa;
+      --bg-bottom: #f6fbfe;
+      --card: rgba(255, 255, 255, 0.92);
+      --ink: #0f2030;
+      --muted: #536b80;
+      --accent: #089cd0;
+      --warn-bg: rgba(245, 158, 11, 0.10);
+      --warn-border: #d97706;
+      --border: rgba(15, 32, 48, 0.08);
+      --radius: 20px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Hiragino Sans GB", "Helvetica Neue", sans-serif;
+      color: var(--ink);
+      background: linear-gradient(180deg, var(--bg-top) 0%, var(--bg-bottom) 360px, #f7fbfd 100%) fixed;
+      line-height: 1.72;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 28px 18px 64px;
+    }
+    .topbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 18px;
+      letter-spacing: -0.01em;
+    }
+    .brand-badge {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, #27c2ea, #0892cb);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      font-size: 16px;
+      box-shadow: 0 6px 16px rgba(8, 146, 203, 0.24);
+    }
+    .actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .nav-link, .lang-btn {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.85);
+      color: var(--ink);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+    }
+    .lang-btn.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid rgba(255, 255, 255, 0.9);
+      border-radius: var(--radius);
+      padding: 28px 28px 34px;
+      box-shadow: 0 12px 36px rgba(15, 32, 48, 0.06);
+      backdrop-filter: blur(12px);
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 13.5px;
+      margin-bottom: 22px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+    }
+    .warn-box {
+      background: var(--warn-bg);
+      border-left: 4px solid var(--warn-border);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin: 14px 0 22px;
+      font-size: 14.5px;
+    }
+    h2 {
+      font-size: 18px;
+      margin: 26px 0 10px;
+      line-height: 1.35;
+    }
+    p, li { font-size: 15px; color: #1b3145; }
+    ul { padding-left: 20px; margin: 8px 0 14px; }
+    li { margin-bottom: 6px; }
+    a { color: var(--accent); }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 12.5px;
+      background: rgba(15, 32, 48, 0.06);
+      padding: 2px 6px;
+      border-radius: 6px;
+    }
+    .footer-note {
+      margin-top: 24px;
+      text-align: center;
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+    [data-lang] { display: none; }
+    [data-lang].visible { display: block; }
+    @media (max-width: 600px) {
+      .card { padding: 20px 16px 26px; }
+      h1 { font-size: 23px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-badge" aria-hidden="true">◎</span>
+        <span>SonicHz</span>
+      </div>
+      <div class="actions">
+        <a class="nav-link" href="./privacy.html" id="privacyNavLink">隐私政策</a>
+        <a class="nav-link" href="./support.html?lang=zh-Hans" id="supportNavLink">技术支持</a>
+        <button class="lang-btn active" type="button" data-switch="zh">中文</button>
+        <button class="lang-btn" type="button" data-switch="en">English</button>
+      </div>
+    </header>
+
+    <main class="card">
+      <article data-lang="zh" class="visible">
+        <h1>用户协议</h1>
+        <div class="meta">
+          生效日期：2026 年 11 月 19 日 · 最近更新：2026 年 11 月 29 日<br />
+          适用应用：SonicHz（iOS，Bundle ID：<code>com.qiaoweiwei.sleepcleanwater</code>）· 运营主体 / 开发者：QiaoWeiWei
+        </div>
+
+        <p>欢迎使用 SonicHz。在您下载、安装、使用本应用或购买订阅前，请仔细阅读并理解本《用户协议》。您开始使用即视为已同意接受本协议及《隐私政策》的约束。</p>
+
+        <h2>一、服务内容与许可范围</h2>
+        <ul>
+          <li><strong>主要功能模块</strong>：SonicHz 提供本地声学与音频工具，包括<strong>排水</strong>（扬声器/耳机离线多阶段声波与脉冲激励）、<strong>声场</strong>（空间定位演示）、<strong>调频</strong>（多波形精度信号发生器与安全保护开关）、<strong>分析</strong>（实时麦克风频谱与频段检测）与<strong>睡眠</strong>（环境噪音混合与定时渐出）。</li>
+          <li><strong>有限许可</strong>：我们授予您在个人拥有或控制的 Apple 设备上以非商业用途使用 SonicHz 的有限、不可转让、非排他、可撤销许可；本应用所有代码、界面、图标与文案知识产权均归 QiaoWeiWei 所有。</li>
+        </ul>
+
+        <h2>二、重要用耳与使用安全警示</h2>
+        <div class="warn-box">
+          <strong>安全红线：</strong>禁止将正在执行排水或高幅度扫频的扬声器贴近人耳；运行任何<strong>耳机模式</strong>清理程序前，<strong>必须先将耳机从双耳完全取下</strong>。使用过程中如出现耳鸣、耳痛或头晕，请立即点击停止并调低音量。
+        </div>
+        <ul>
+          <li>应用内“高频限幅”与“防爆音渐入”开关仅用于辅助抑制极端高频及瞬态突发声响，不能替代您对物理音量与使用距离的合理控制。</li>
+        </ul>
+
+        <h2>三、免责声明（非检测仪器、非维修担保、非医疗设备）</h2>
+        <ul>
+          <li><strong>非机身湿度测量</strong>：排水动画与提示不测量手机内部进水量、湿度、温度或物理器件状态。</li>
+          <li><strong>不保证硬件修复</strong>：受进水深浅、液体黏度、密封胶圈及扬声器老化影响，SonicHz 不担保必定能排出全部积水或恢复故障硬件；严重进水请联系 Apple 官方或授权维修中心。</li>
+          <li><strong>非医疗诊断或治疗</strong>：频谱显示、听感频段工具及睡眠白噪音均不构成医疗器械、听力诊断或治疗建议。</li>
+        </ul>
+
+        <h2>四、Pro 订阅、自动续费与退款规则</h2>
+        <ul>
+          <li><strong>方案与标识</strong>：通过 Apple App Store 提供 <strong>SonicHz Pro 周订阅</strong>（<code>com.sleepcleanwater.weeklyFree</code>，符合资格者可享 3 天免费试用）及 <strong>SonicHz Pro 年订阅</strong>（<code>com.sleepcleanwater.year</code>），既有非消耗型终身授权用户（<code>app.fieldtone.benchkit</code>）可通过“恢复购买”保留权益。具体价格以 App Store 购买弹窗当地币种显示为准。</li>
+          <li><strong>扣款与自动续期</strong>：确认购买后由您的 Apple ID 账户扣款；若含免费试用，未在试用结束前至少 <strong>24 小时</strong> 取消的，将在试用期满后自动转为付费周期。订阅将在当前周期结束前 24 小时内自动续期扣款，除非您至少提前 24 小时关闭自动续订。</li>
+          <li><strong>管理、取消与恢复</strong>：可随时前往 iOS <strong>“设置” &gt; [Apple 账户] &gt; “订阅”</strong> 或应用内 <strong>“设置” &gt; “管理订阅”</strong> 取消自动续订；已扣费周期内权益持续有效至周期结束。重装或换机可点击“恢复购买”，由 Apple 提供交易记录并由 RevenueCat 验证和同步 Pro 权益。</li>
+          <li><strong>退款申请</strong>：付款与退款均由 Apple 统一管理，请前往 <a href="https://reportaproblem.apple.com" target="_blank" rel="noopener noreferrer">reportaproblem.apple.com</a> 申请，开发者无法直接审批退款。</li>
+        </ul>
+
+        <h2>五、行为规范与责任限制</h2>
+        <ul>
+          <li>不得对本应用进行反向工程、破解、篡改或绕过 Apple 应用内购买及 RevenueCat 权益校验，亦不得用于制造恶意噪音滋扰或违法用途。</li>
+          <li>在法律允许的最大范围内，SonicHz 按“现状”提供；因设备硬件损坏、误操作或不可抗力导致的间接损失，我们不承担赔偿责任；如依法须承担直接责任，累计赔偿以您索赔前 12 个月内就本应用实际支付的费用总额为限。</li>
+        </ul>
+
+        <h2>六、Apple App Store 补充约定</h2>
+        <ul>
+          <li>本协议由您与 QiaoWeiWei 订立，与 Apple Inc. 无关；Apple 不承担本应用的维护与支持义务。</li>
+          <li>Apple《标准许可最终用户协议》（<a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener noreferrer">Standard EULA</a>）在适用场景下补充适用。</li>
+          <li>Apple 及其子公司为本协议的第三方受益人，您接受本协议后 Apple 有权依约向您行使第三方受益人权利。</li>
+        </ul>
+
+        <h2>七、适用法律与联系我们</h2>
+        <p>本协议受中华人民共和国大陆地区现行法律管辖（不限制消费者依法享有的当地强制性保护权益）。如条款更新，我们将同步修改页面“最近更新”日期。</p>
+        <ul>
+          <li><strong>运营主体 / 开发者</strong>：QiaoWeiWei</li>
+          <li><strong>联系邮箱</strong>：769221480@qq.com</li>
+          <li><strong>官方网站</strong>：<a href="https://guogee.github.io/">https://guogee.github.io/</a></li>
+        </ul>
+      </article>
+
+      <article data-lang="en">
+        <h1>Terms of Service</h1>
+        <div class="meta">
+          Effective Date: November 19, 2026 · Last Updated: November 29, 2026<br />
+          App: SonicHz (iOS, Bundle ID: <code>com.qiaoweiwei.sleepcleanwater</code>) · Operator / Developer: QiaoWeiWei
+        </div>
+
+        <p>Welcome to SonicHz. By downloading, installing, accessing, or purchasing a subscription in SonicHz, you agree to be bound by these Terms of Service and our Privacy Policy.</p>
+
+        <h2>1. Scope of Service &amp; Limited License</h2>
+        <ul>
+          <li><strong>Features</strong>: SonicHz provides on-device acoustic tools including <strong>Cleaner</strong> (speaker and off-ear earbud frequency/pulse sweeps), <strong>Spatial Stage</strong> (spatial audio positioning), <strong>Tone / Synth</strong> (precision tone generator with treble limiter and anti-pop protection), <strong>Analyze / Listen</strong> (live microphone spectrum &amp; listening span), and <strong>Sleep / Scene</strong> (ambient noise mixer and sleep fade timer).</li>
+          <li><strong>License</strong>: We grant you a limited, personal, non-exclusive, non-transferable, revocable license to use SonicHz on Apple-branded devices you own or control for lawful, personal non-commercial purposes.</li>
+        </ul>
+
+        <h2>2. Critical Audio &amp; Hearing Safety Rules</h2>
+        <div class="warn-box">
+          <strong>Safety Warning:</strong> Never hold active high-amplitude cleaning sweeps directly against your ears. <strong>Always remove wired, USB, or Bluetooth earbuds from your ears before running any earbud cleaning sweep.</strong> Stop immediately and lower your volume if you feel ear discomfort, ringing, or dizziness.
+        </div>
+        <ul>
+          <li>Software safeguards (treble limiter and anti-pop soft fade) reduce sharp transients or extreme high-frequency levels but do not replace physical volume restraint.</li>
+        </ul>
+
+        <h2>3. Disclaimers (Not a Sensor, Repair Warranty, or Medical Device)</h2>
+        <ul>
+          <li><strong>Not a Moisture Meter</strong>: Cleaner visuals and frequency displays are illustrative only and do not measure internal moisture, humidity, temperature, or membrane status.</li>
+          <li><strong>No Repair Guarantee</strong>: Acoustic cleaning outcomes depend on hardware seals, liquid viscosity, and device condition. Contact Apple or an authorized service provider for liquid-damaged hardware.</li>
+          <li><strong>Not a Medical Device</strong>: Spectrum readouts, hearing spans, and sleep/focus noise tools are not intended for hearing diagnosis, tinnitus therapy, or medical advice.</li>
+        </ul>
+
+        <h2>4. Pro Subscriptions, Auto-Renewal &amp; Refunds</h2>
+        <ul>
+          <li><strong>Plans</strong>: Offered through the Apple App Store — <strong>SonicHz Pro Weekly</strong> (<code>com.sleepcleanwater.weeklyFree</code>, eligible 3-day free trial) and <strong>SonicHz Pro Yearly</strong> (<code>com.sleepcleanwater.year</code>). Legacy non-consumable lifetime holders (<code>app.fieldtone.benchkit</code>) retain access via Restore Purchases. Exact pricing in local currency is displayed on Apple's checkout sheet.</li>
+          <li><strong>Billing &amp; Auto-Renewal</strong>: Payment is charged to your Apple ID Account upon purchase confirmation (or after any free trial unless canceled at least <strong>24 hours</strong> before trial end). Subscriptions automatically renew within 24 hours prior to the end of each period unless auto-renew is turned off at least 24 hours before period end.</li>
+          <li><strong>Management &amp; Restore</strong>: Manage or cancel anytime in <strong>iOS Settings &gt; Apple Account &gt; Subscriptions</strong> or SonicHz <strong>Settings &gt; Manage Subscription</strong>. After reinstalling or changing devices, use <strong>Restore Purchases</strong>; Apple supplies the transaction record and RevenueCat verifies and syncs the Pro entitlement.</li>
+          <li><strong>Refunds</strong>: Handled exclusively by Apple at <a href="https://reportaproblem.apple.com" target="_blank" rel="noopener noreferrer">reportaproblem.apple.com</a>.</li>
+        </ul>
+
+        <h2>5. Acceptable Use &amp; Limitation of Liability</h2>
+        <ul>
+          <li>You may not reverse engineer, tamper with, or bypass Apple in-app purchase or RevenueCat entitlement verification, or misuse SonicHz to cause unlawful noise nuisance or harm.</li>
+          <li>TO THE MAXIMUM EXTENT PERMITTED BY LAW, SONICHZ IS PROVIDED "AS IS" WITHOUT WARRANTIES OF ANY KIND. WE ARE NOT LIABLE FOR INDIRECT, INCIDENTAL, CONSEQUENTIAL, OR HARDWARE LIQUID-DAMAGE LOSSES, AND TOTAL DIRECT LIABILITY SHALL NOT EXCEED FEES YOU PAID FOR SONICHZ IN THE 12 MONTHS PRECEDING THE CLAIM.</li>
+        </ul>
+
+        <h2>6. Apple App Store Terms &amp; Third-Party Beneficiary</h2>
+        <ul>
+          <li>These Terms are solely between you and QiaoWeiWei, not Apple Inc. Apple has no maintenance or support responsibility for SonicHz.</li>
+          <li>Apple's <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener noreferrer">Standard Licensed Application EULA</a> applies alongside these Terms where required.</li>
+          <li>Apple and its subsidiaries are third-party beneficiaries of these Terms with the right to enforce them upon your acceptance.</li>
+        </ul>
+
+        <h2>7. Governing Law &amp; Contact</h2>
+        <p>Governed by the laws of mainland China, without limiting mandatory local consumer protections.</p>
+        <ul>
+          <li><strong>Developer / Operator</strong>: QiaoWeiWei</li>
+          <li><strong>Email</strong>: 769221480@qq.com</li>
+          <li><strong>Website</strong>: <a href="https://guogee.github.io/">https://guogee.github.io/</a></li>
+        </ul>
+      </article>
+    </main>
+
+    <p class="footer-note">SonicHz · Terms of Service</p>
+  </div>
+
+  <script>
+    (function () {
+      var btns = document.querySelectorAll('[data-switch]');
+      var articles = document.querySelectorAll('[data-lang]');
+      var privacyNav = document.getElementById('privacyNavLink');
+      var supportNav = document.getElementById('supportNavLink');
+      function setLang(lang) {
+        articles.forEach(function (el) {
+          el.classList.toggle('visible', el.getAttribute('data-lang') === lang);
+        });
+        btns.forEach(function (b) {
+          b.classList.toggle('active', b.getAttribute('data-switch') === lang);
+        });
+        document.documentElement.lang = lang === 'en' ? 'en' : 'zh-Hans';
+        privacyNav.textContent = lang === 'en' ? 'Privacy Policy' : '隐私政策';
+        privacyNav.href = './privacy.html?lang=' + lang;
+        supportNav.textContent = lang === 'en' ? 'Support' : '技术支持';
+        supportNav.href = './support.html?lang=' + (lang === 'en' ? 'en' : 'zh-Hans');
+      }
+      btns.forEach(function (b) {
+        b.addEventListener('click', function () { setLang(b.getAttribute('data-switch')); });
+      });
+      var q = new URLSearchParams(location.search).get('lang');
+      if (q === 'en' || q === 'zh') {
+        setLang(q);
+      } else if ((navigator.language || '').toLowerCase().indexOf('zh') !== 0) {
+        setLang('en');
+      }
+    })();
+  </script>
+</body>
+</html>

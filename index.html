@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="referrer" content="no-referrer" />
+  <link rel="icon" href="data:," />
+  <meta name="description" content="SonicHz support and troubleshooting." />
+  <title>SonicHz Support</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f3f8fb;
+      --card: #fff;
+      --ink: #142638;
+      --muted: #52697d;
+      --accent: #087fa9;
+      --line: #dce8ee;
+      --notice: #fff7e6;
+      --notice-line: #e9bc55;
+      --radius: 20px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: linear-gradient(180deg, #dceff7 0, var(--bg) 340px, #f8fbfc 100%) fixed;
+      font: 16px/1.65 -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Noto Sans", sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--accent); text-underline-offset: 3px; }
+    a:focus-visible, select:focus-visible { outline: 3px solid #39a9d1; outline-offset: 3px; }
+    .page { width: min(100% - 32px, 820px); margin-inline: auto; padding: 24px 0 56px; }
+    .topbar { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 20px; }
+    .brand { display: inline-flex; align-items: center; gap: 10px; color: var(--ink); font-weight: 750; letter-spacing: -.02em; text-decoration: none; }
+    .mark { display: grid; width: 36px; height: 36px; place-items: center; border-radius: 12px; color: #fff; background: linear-gradient(135deg, #25b9dd, #087fa9); box-shadow: 0 7px 18px #087fa933; }
+    .language { min-width: 150px; max-width: 50%; padding: 8px 12px; border: 1px solid var(--line); border-radius: 999px; background: #fff; color: var(--ink); font: inherit; font-size: 14px; }
+    main { overflow: hidden; border: 1px solid #fff; border-radius: var(--radius); background: var(--card); box-shadow: 0 14px 42px #18364a12; }
+    .hero { padding: clamp(24px, 5vw, 42px); background: radial-gradient(ellipse at 90% 0, #d5f1fa 0, transparent 58%), #f8fcfd; border-bottom: 1px solid var(--line); }
+    .eyebrow { margin: 0 0 4px; color: var(--accent); font-size: 12px; font-weight: 750; letter-spacing: .12em; text-transform: uppercase; }
+    h1 { margin: 0; font-size: clamp(28px, 5vw, 38px); line-height: 1.18; letter-spacing: -.035em; }
+    .intro { max-width: 58ch; margin: 12px 0 0; color: var(--muted); font-size: 17px; }
+    .content { display: grid; gap: 22px; padding: clamp(18px, 4vw, 32px); }
+    section { min-width: 0; }
+    h2 { margin: 0 0 8px; font-size: 20px; line-height: 1.3; }
+    p { margin: 0; }
+    .contact { padding: 22px; border: 1px solid var(--line); border-radius: 16px; background: #fbfdfe; }
+    .contact > p { color: var(--muted); }
+    .email { display: inline-flex; align-items: center; min-height: 44px; margin-top: 16px; padding: 9px 16px; border-radius: 999px; color: #fff; background: var(--accent); font-weight: 700; text-decoration: none; }
+    .email[hidden], .pending[hidden] { display: none; }
+    .pending { margin-top: 16px; padding: 12px 14px; border: 1px solid var(--notice-line); border-radius: 12px; background: var(--notice); color: #533d0b; font-size: 14px; }
+    .details { margin: 15px 0 0; padding-inline-start: 22px; color: var(--muted); }
+    .details li + li { margin-top: 3px; }
+    .sensitive { margin-top: 16px; color: var(--muted); font-size: 14px; }
+    .faq-list { display: grid; gap: 10px; }
+    details { border: 1px solid var(--line); border-radius: 14px; background: #fff; }
+    summary { padding: 14px 16px; font-weight: 700; cursor: pointer; }
+    summary::marker { color: var(--accent); }
+    details p { padding: 0 16px 16px; color: var(--muted); }
+    .safety { padding: 18px 20px; border-inline-start: 4px solid var(--accent); border-radius: 12px; background: #eef8fb; }
+    .safety h2 { font-size: 17px; }
+    .safety p, .footer { color: var(--muted); }
+    footer { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 18px; padding: 18px clamp(18px, 4vw, 32px) 24px; border-top: 1px solid var(--line); font-size: 14px; }
+    .legal-links { display: flex; flex-wrap: wrap; gap: 8px 18px; }
+    .footer { width: 100%; font-size: 12px; }
+    [dir="rtl"] body { text-align: right; }
+    [dir="rtl"] .eyebrow { letter-spacing: 0; }
+    [dir="rtl"] .safety { border-inline-start: 0; border-inline-end: 4px solid var(--accent); }
+    @media (max-width: 560px) {
+      .page { width: min(100% - 20px, 820px); padding-top: 12px; }
+      .topbar { align-items: flex-start; }
+      .language { min-width: 130px; }
+      .contact { padding: 18px; }
+      .intro { font-size: 16px; }
+      footer { align-items: flex-start; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="topbar">
+      <a class="brand" id="homeLink" href="./support.html">
+        <span class="mark" aria-hidden="true">◎</span><span>SonicHz</span>
+      </a>
+      <select class="language" id="languageSelect" aria-label="Select language">
+        <option value="en">English</option>
+        <option value="pt-BR">Português (Brasil)</option>
+        <option value="es">Español</option>
+        <option value="th">ไทย</option>
+        <option value="zh-Hans">简体中文</option>
+        <option value="zh-Hant">繁體中文</option>
+        <option value="ja">日本語</option>
+        <option value="ko">한국어</option>
+        <option value="fr">Français</option>
+        <option value="de">Deutsch</option>
+        <option value="it">Italiano</option>
+        <option value="vi">Tiếng Việt</option>
+        <option value="pl">Polski</option>
+        <option value="ru">Русский</option>
+        <option value="tr">Türkçe</option>
+        <option value="ar">العربية</option>
+        <option value="id">Bahasa Indonesia</option>
+      </select>
+    </header>
+
+    <main>
+      <div class="hero">
+        <h1 id="pageTitle">SonicHz Support</h1>
+        <p class="intro" id="intro">Help with sound playback, speaker care, microphone access, and purchases.</p>
+      </div>
+      <div class="content">
+        <section class="contact" aria-labelledby="contactTitle">
+          <h2 id="contactTitle">Contact support</h2>
+          <p id="contactText">For help, email us and include the details below so we can understand what happened.</p>
+          <a class="email" id="emailLink" href="mailto:" hidden>Email support</a>
+          <div class="pending" id="emailPending" role="status"></div>
+          <p class="sensitive" id="emailDisclosure"></p>
+          <h3 id="detailsTitle" style="margin: 18px 0 0; font-size: 15px;">Helpful details to include</h3>
+          <ul class="details" id="detailsList"></ul>
+          <p class="sensitive" id="sensitiveNote"></p>
+        </section>
+
+        <section aria-labelledby="faqTitle">
+          <h2 id="faqTitle">Common questions</h2>
+          <div class="faq-list" id="faqList"></div>
+        </section>
+
+        <section class="safety" aria-labelledby="safetyTitle">
+          <h2 id="safetyTitle">Safety note</h2>
+          <p id="safetyText"></p>
+        </section>
+      </div>
+      <footer>
+        <div class="legal-links">
+          <a id="privacyLink" href="./privacy.html?lang=en">Privacy Policy</a>
+          <a id="termsLink" href="./terms.html?lang=en">Terms of Service</a>
+        </div>
+        <p class="footer" id="footerText"></p>
+      </footer>
+    </main>
+  </div>
+  <script>
+    // Add a monitored email address here before publishing. No server or form endpoint is used.
+    const SUPPORT_EMAIL = "769221480@qq.com";
+    function resolveLocale(requested, browserLocales, supported) {
+      const candidates = [requested, ...(browserLocales || [])].filter(Boolean);
+      for (const candidate of candidates) {
+        const normalized = candidate.toLowerCase().replaceAll("_", "-");
+        const exact = Object.keys(supported).find((locale) => locale.toLowerCase() === normalized);
+        if (exact) return exact;
+        if (normalized === "zh-tw" || normalized === "zh-hk" || normalized === "zh-mo" || normalized.includes("-hant")) return "zh-Hant";
+        if (normalized.includes("-hans")) return "zh-Hans";
+        if (normalized.startsWith("zh")) return "zh-Hans";
+        if (normalized === "pt") return "pt-BR";
+        const base = normalized.split("-")[0];
+        const match = Object.keys(supported).find((locale) => locale.toLowerCase() === base);
+        if (match) return match;
+      }
+      return "en";
+    }
+
+    function addTextList(target, values) {
+      target.replaceChildren(...values.map((value) => {
+        const item = document.createElement("li");
+        item.textContent = value;
+        return item;
+      }));
+    }
+
+    function render(locale, translations) {
+      const copy = translations[locale];
+      if (!copy) throw new Error("Missing support translation: " + locale);
+      const root = document.documentElement;
+      root.lang = locale;
+      root.dir = locale === "ar" ? "rtl" : "ltr";
+      document.title = copy.title + " · SonicHz";
+      document.querySelector('meta[name="description"]').content = copy.intro;
+      document.getElementById("pageTitle").textContent = copy.title;
+      document.getElementById("homeLink").href = "./support.html?lang=" + encodeURIComponent(locale);
+      document.getElementById("intro").textContent = copy.intro;
+      document.getElementById("contactTitle").textContent = copy.contactTitle;
+      document.getElementById("contactText").textContent = copy.contactText;
+      document.getElementById("emailDisclosure").textContent = copy.emailDisclosure;
+      document.getElementById("detailsTitle").textContent = copy.detailsTitle;
+      document.getElementById("sensitiveNote").textContent = copy.sensitiveNote;
+      document.getElementById("faqTitle").textContent = copy.faqTitle;
+      document.getElementById("safetyTitle").textContent = copy.safetyTitle;
+      document.getElementById("safetyText").textContent = copy.safetyText;
+      document.getElementById("footerText").textContent = copy.footer;
+      addTextList(document.getElementById("detailsList"), copy.details);
+
+      const faqList = document.getElementById("faqList");
+      faqList.replaceChildren(...copy.faqs.map((faq) => {
+        const item = document.createElement("details");
+        const question = document.createElement("summary");
+        const answer = document.createElement("p");
+        question.textContent = faq.q;
+        answer.textContent = faq.a;
+        item.append(question, answer);
+        return item;
+      }));
+
+      const email = SUPPORT_EMAIL.trim();
+      const emailLink = document.getElementById("emailLink");
+      const emailPending = document.getElementById("emailPending");
+      const isEmailConfigured = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+      emailLink.hidden = !isEmailConfigured;
+      emailPending.hidden = isEmailConfigured;
+      emailPending.textContent = copy.emailMissing;
+      if (isEmailConfigured) {
+        emailLink.href = "mailto:" + email;
+        emailLink.textContent = copy.emailLabel + " · " + email;
+        emailLink.setAttribute("aria-label", copy.emailLabel + ": " + email);
+      }
+
+      const legalLanguage = locale.startsWith("zh") ? "zh" : "en";
+      const privacyLink = document.getElementById("privacyLink");
+      const termsLink = document.getElementById("termsLink");
+      privacyLink.textContent = copy.privacyLink;
+      termsLink.textContent = copy.termsLink;
+      privacyLink.href = "./privacy.html?lang=" + legalLanguage;
+      termsLink.href = "./terms.html?lang=" + legalLanguage;
+      document.getElementById("languageSelect").value = locale;
+      document.getElementById("languageSelect").setAttribute("aria-label", copy.languageLabel);
+    }
+
+    fetch("./support-locales.json")
+      .then((response) => {
+        if (!response.ok) throw new Error("Could not load support translations");
+        return response.json();
+      })
+      .then((translations) => {
+        const supported = Object.fromEntries(Object.keys(translations).map((locale) => [locale, true]));
+        const queryLocale = new URLSearchParams(window.location.search).get("lang");
+        const locale = resolveLocale(queryLocale, navigator.languages || [navigator.language], supported);
+        render(locale, translations);
+        document.getElementById("languageSelect").addEventListener("change", (event) => {
+          render(event.target.value, translations);
+          const url = new URL(window.location.href);
+          url.searchParams.set("lang", event.target.value);
+          window.history.replaceState({}, "", url);
+        });
+      })
+      .catch(() => {
+        document.getElementById("emailPending").hidden = false;
+        document.getElementById("emailPending").textContent = "Support text could not be loaded. Please refresh this page.";
+      });
+  </script>
+</body>
+</html>

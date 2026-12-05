@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SonicHz · 隐私政策 / Privacy Policy</title>
+  <style>
+    :root {
+      --bg-top: #dcf0fa;
+      --bg-bottom: #f6fbfe;
+      --card: rgba(255, 255, 255, 0.92);
+      --ink: #0f2030;
+      --muted: #536b80;
+      --accent: #089cd0;
+      --accent-soft: rgba(8, 156, 208, 0.10);
+      --border: rgba(15, 32, 48, 0.08);
+      --radius: 20px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Hiragino Sans GB", "Helvetica Neue", sans-serif;
+      color: var(--ink);
+      background: linear-gradient(180deg, var(--bg-top) 0%, var(--bg-bottom) 360px, #f7fbfd 100%) fixed;
+      line-height: 1.72;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 28px 18px 64px;
+    }
+    .topbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 18px;
+      letter-spacing: -0.01em;
+    }
+    .brand-badge {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, #27c2ea, #0892cb);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      font-size: 16px;
+      box-shadow: 0 6px 16px rgba(8, 146, 203, 0.24);
+    }
+    .actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .nav-link, .lang-btn {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.85);
+      color: var(--ink);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+    }
+    .lang-btn.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid rgba(255, 255, 255, 0.9);
+      border-radius: var(--radius);
+      padding: 28px 28px 34px;
+      box-shadow: 0 12px 36px rgba(15, 32, 48, 0.06);
+      backdrop-filter: blur(12px);
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 13.5px;
+      margin-bottom: 22px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+    }
+    .summary-box {
+      background: var(--accent-soft);
+      border-left: 4px solid var(--accent);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin-bottom: 24px;
+      font-size: 14.5px;
+    }
+    h2 {
+      font-size: 18px;
+      margin: 26px 0 10px;
+      line-height: 1.35;
+    }
+    p, li { font-size: 15px; color: #1b3145; }
+    ul { padding-left: 20px; margin: 8px 0 14px; }
+    li { margin-bottom: 6px; }
+    .table-wrap { overflow-x: auto; margin: 12px 0 18px; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+      background: rgba(255, 255, 255, 0.72);
+      border-radius: 12px;
+      overflow: hidden;
+    }
+    th, td {
+      text-align: left;
+      padding: 11px 12px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+    th {
+      background: rgba(8, 156, 208, 0.08);
+      font-weight: 700;
+      font-size: 13px;
+      color: var(--ink);
+    }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 12.5px;
+      background: rgba(15, 32, 48, 0.06);
+      padding: 2px 6px;
+      border-radius: 6px;
+    }
+    .footer-note {
+      margin-top: 24px;
+      text-align: center;
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+    [data-lang] { display: none; }
+    [data-lang].visible { display: block; }
+    @media (max-width: 640px) {
+      .card { padding: 20px 16px 26px; }
+      h1 { font-size: 23px; }
+      table, thead, tbody, th, td, tr { display: block; width: 100%; }
+      thead { display: none; }
+      table { background: transparent; }
+      tr {
+        background: rgba(255, 255, 255, 0.85);
+        border: 1px solid var(--border);
+        border-radius: 14px;
+        padding: 10px 12px;
+        margin-bottom: 10px;
+      }
+      td {
+        border-bottom: none;
+        padding: 4px 0;
+        font-size: 13.5px;
+      }
+      td::before {
+        content: attr(data-label);
+        display: block;
+        font-size: 11.5px;
+        font-weight: 700;
+        color: var(--muted);
+        margin-bottom: 1px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-badge" aria-hidden="true">◎</span>
+        <span>SonicHz</span>
+      </div>
+      <div class="actions">
+        <a class="nav-link" href="./terms.html" id="termsNavLink">用户协议</a>
+        <a class="nav-link" href="./support.html?lang=zh-Hans" id="supportNavLink">技术支持</a>
+        <button class="lang-btn active" type="button" data-switch="zh">中文</button>
+        <button class="lang-btn" type="button" data-switch="en">English</button>
+      </div>
+    </header>
+
+    <main class="card">
+      <article data-lang="zh" class="visible">
+        <h1>隐私政策</h1>
+        <div class="meta">
+          生效日期：2026 年 11 月 23 日 · 最近更新：2026 年 11 月 29 日<br />
+          适用应用：SonicHz（iOS，Bundle ID：<code>com.qiaoweiwei.sleepcleanwater</code>）· 运营主体 / 开发者：QiaoWeiWei
+        </div>
+
+        <div class="summary-box">
+          SonicHz 遵循<strong>数据最小化</strong>原则：本版本不要求登录，也不会通过应用自动收集姓名、邮箱等身份资料。若您主动向技术支持邮箱发送邮件，我们会收到发件邮箱地址、邮件正文、附件及您自愿提供的诊断信息，仅用于答复和处理支持请求；应用不会自动代您发送这些内容。邮件可能由您和收件方使用的邮件服务提供商按各自隐私条款传输和处理。请勿发送密码、支付凭证或其他不必要的敏感信息。应用使用 PostHog 产品分析，记录应用安装、更新、启动与前后台生命周期事件，以及您主动开始清理播放时的清理模式、预览或完整播放类型、扬声器或耳机目标和播放时长。打开功能模块或点击应用按钮时，App 还会记录固定的模块名称和按钮 ID；播放、麦克风权限、订阅购买和恢复操作的结果也会分别记录。这些手动事件不包含本地化按钮文案或用户输入。PostHog SDK 会附加随机生成的伪名标识符、应用/系统版本、设备类型、设备系统地区、时区、屏幕尺寸和网络连接类型等技术上下文；连接请求也会向 PostHog 服务端暴露 IP 地址等网络元数据。数据发送至 PostHog 美国数据端（<code>https://us.i.posthog.com</code>）。应用还集成 RevenueCat 管理应用内购买和订阅权益；RevenueCat 会处理 Apple 交易/购买记录和 SDK 自动生成的随机匿名 App User ID，以验证交易并返回 Pro 权益状态。应用不向 RevenueCat 提供邮箱或 Apple 账户凭据，也没有自有账号将该匿名 ID 关联到个人身份。应用不会发送麦克风音频、运动传感器读数、本应用内保存的语言选择、调频/睡眠/音量偏好或本地清理历史；SDK 自动附加的地区信息来自设备系统首选语言；页面浏览、界面交互自动捕获、Session Replay 和用户登录识别均已关闭。
+        </div>
+
+        <h2>一、设备权限与本地数据处理</h2>
+        <p>仅在您主动开启对应功能时，SonicHz 才会在 iOS 系统权限范围内于设备本地读取以下信息：</p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>权限 / 数据类型</th>
+                <th>所属模块</th>
+                <th>处理目的与方式</th>
+                <th>存储与传输</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td data-label="权限 / 数据类型"><strong>麦克风音频流</strong><br /><code>NSMicrophoneUsageDescription</code></td>
+                <td data-label="所属模块">分析（实时频谱与音高检测）</td>
+                <td data-label="处理目的与方式">仅在开启频谱分析时通过本地音频引擎在内存中计算实时 FFT 频谱与主频峰值并绘制波形。</td>
+                <td data-label="存储与传输">仅限内存实时运算；不录制音频文件、不写入磁盘、不上传服务器。</td>
+              </tr>
+              <tr>
+                <td data-label="权限 / 数据类型"><strong>运动与方向传感器</strong><br /><code>NSMotionUsageDescription</code></td>
+                <td data-label="所属模块">排水（机身朝向提示）</td>
+                <td data-label="处理目的与方式">通过 <code>CoreMotion</code> 读取重力分量，判断底部扬声器是否朝下以便提示有效排水姿态。</td>
+                <td data-label="存储与传输">仅限会话期间内存判断；不保存轨迹、不上传。</td>
+              </tr>
+              <tr>
+                <td data-label="权限 / 数据类型"><strong>音频输出路由与系统音量</strong><br /><code>AVAudioSession</code> / <code>MPVolumeView</code></td>
+                <td data-label="所属模块">排水 / 声场 / 调频</td>
+                <td data-label="处理目的与方式">本地识别当前路由类型（内置扬声器、有线或蓝牙耳机）与系统音量，用于启用耳机安全限幅、摘下耳机提示与推荐音量校验。</td>
+                <td data-label="存储与传输">仅本地读取路由名称用于界面提示；不关联身份且不上传。</td>
+              </tr>
+              <tr>
+                <td data-label="权限 / 数据类型"><strong>本地偏好设置与运行记录</strong><br /><code>UserDefaults</code></td>
+                <td data-label="所属模块">全模块与设置</td>
+                <td data-label="处理目的与方式">本地记录语言偏好、新手引导状态、调频频率与波形参数、高频限幅与防爆音渐入开关、默认排水时长/音量、睡眠噪音混合与定时设置、评分提示版本号，以及最多 30 条本地完成的排水运行记录。</td>
+                <td data-label="存储与传输">仅保存在您设备的系统沙盒中；卸载应用即永久清除。</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2>二、应用内购买与订阅处理</h2>
+        <ul>
+          <li>SonicHz 提供 Pro 自动续期订阅（<code>com.sleepcleanwater.weeklyFree</code>、<code>com.sleepcleanwater.year</code>）并支持历史非消耗型终身授权（<code>app.fieldtone.benchkit</code>）。</li>
+          <li>付款、续费和退款由 <strong>Apple App Store（StoreKit 2）</strong> 处理；RevenueCat SDK 通过 Apple 商品和交易信息加载价格、购买/恢复交易，并验证权益状态。App 根据 RevenueCat 的 <code>pro</code> Entitlement 决定是否开放 Pro 功能。</li>
+          <li>RevenueCat 会接收交易/购买历史信息和其生成的随机匿名 App User ID，用于收据验证、订阅状态及服务分析。我们不会收集或存储您的 Apple 账户凭据、姓名、邮箱、账单地址或支付信息；应用没有自有账号，也不向 RevenueCat 传送可直接识别您身份的账号资料。旧版本 StoreKit 2 用户更新后，应用仅在首次启动时检查本机当前有效的旧交易并同步一次；以后权益查询和恢复购买均由 RevenueCat 处理。</li>
+        </ul>
+
+        <h2>三、第三方 SDK、追踪与广告声明</h2>
+        <ul>
+          <li><strong>PostHog 产品分析</strong>：PostHog 接收上述生命周期、模块打开、按钮点击、音频播放、麦克风权限、订阅购买/恢复和清理播放事件，以及伪名标识符、应用/系统版本、设备类型、设备系统地区、时区、屏幕尺寸、网络连接类型和连接所需的网络元数据，用于产品分析；详见 <a href="https://posthog.com/privacy">PostHog 隐私政策</a>。本版本不调用用户识别 API。</li>
+          <li><strong>RevenueCat 订阅 SDK</strong>：接收 Apple 交易/购买历史和 SDK 生成的随机匿名 App User ID，用于收据验证、提供 <code>pro</code> Entitlement 权益状态及服务分析。应用没有登录账号，不向 SDK 提供邮箱或 Apple 账户信息；详见 <a href="https://www.revenuecat.com/docs/platform-resources/apple-platform-resources/apple-app-privacy">RevenueCat Apple 隐私披露说明</a>。</li>
+          <li><strong>不进行跨应用追踪（<code>NSPrivacyTracking = false</code>）</strong>：不访问广告标识符（IDFA），不用于跨应用或跨网站广告追踪，也不向数据经纪商出售数据。</li>
+          <li><strong>关闭的采集功能</strong>：页面浏览和界面交互自动捕获、Session Replay、调查问卷及 feature flag 预加载均已关闭；麦克风音频、运动传感器数据、已保存的应用偏好和本地运行历史不会发送。</li>
+        </ul>
+
+        <h2>四、信息保留与您的权利</h2>
+        <ul>
+          <li><strong>存储与删除</strong>：应用没有账号体系或自有分析服务器。已发送的分析事件由 PostHog 按项目配置和适用政策处理与保留；RevenueCat 按其服务政策处理交易和订阅状态记录。未发送的 SDK 队列、随机标识符、本地设置和运行记录保存在设备沙盒中，卸载后从设备移除。卸载不会删除已发送给 PostHog 或 RevenueCat 的记录；由于 RevenueCat ID 为匿名标识，仅卸载应用无法删除服务器端记录。</li>
+          <li><strong>撤回授权</strong>：您可随时前往 iOS <strong>“设置” &gt; “隐私与安全性” &gt; “麦克风” / “运动与健身”</strong> 关闭权限；其余无需相应权限的功能仍可正常使用。</li>
+          <li><strong>分析控制与法定权利</strong>：当前版本没有应用内分析开关。如需咨询已发送的分析记录或提出访问/删除请求，请通过下方邮箱联系我们；我们会在适用法律允许且能够定位相关记录时，通过 PostHog 项目处理。</li>
+        </ul>
+
+        <h2>五、未成年人保护</h2>
+        <p>SonicHz 不面向 13 周岁（或当地法定更高年龄）以下未成年人提供独立账号或个人数据收集服务。若监护人有任何隐私疑问，请随时联系我们。</p>
+
+        <h2>六、政策更新与联系方式</h2>
+        <p>如后续版本引入网络同步或诊断上报功能，我们将在变更生效前更新本政策并于应用内或版本说明中提示。</p>
+        <ul>
+          <li><strong>运营主体 / 开发者</strong>：QiaoWeiWei</li>
+          <li><strong>联系邮箱</strong>：769221480@qq.com</li>
+          <li><strong>官方网站</strong>：<a href="https://guogee.github.io/">https://guogee.github.io/</a></li>
+        </ul>
+      </article>
+
+      <article data-lang="en">
+        <h1>Privacy Policy</h1>
+        <div class="meta">
+          Effective Date: November 23, 2026 · Last Updated: November 29, 2026<br />
+          App: SonicHz (iOS, Bundle ID: <code>com.qiaoweiwei.sleepcleanwater</code>) · Operator: QiaoWeiWei
+        </div>
+
+        <div class="summary-box">
+          SonicHz follows <strong>data minimization</strong>. This version requires no sign-in and does not automatically collect names, email addresses, or similar identity details through the app. If you choose to email support, we receive your sender address, message, attachments, and diagnostic details you choose to include, solely to respond to and handle your request; the app does not send this information automatically. Email services used by you and by the recipient mailbox provider may transmit or process the message under their own privacy terms. Do not send passwords, payment credentials, or other sensitive information that is not needed. SonicHz uses PostHog for product analytics, recording app installation, update, launch, and foreground/background lifecycle events, plus the cleaning mode, preview/full playback type, speaker/earbud target, and duration when you start a cleaning sound. The app also records stable module names and button IDs when you open feature modules or tap app controls, and separately records outcomes for playback, microphone permission, subscription purchase, and restore actions. These manual events do not include localized button labels or user-entered content. The SDK attaches a random pseudonymous identifier and technical context such as app/system version, device type, system locale, time zone, screen dimensions, and network connection type. Network requests expose connection metadata such as IP address to PostHog. Data is sent to PostHog's US endpoint (<code>https://us.i.posthog.com</code>). SonicHz also integrates RevenueCat to manage in-app purchases and subscription entitlements. RevenueCat processes Apple transaction/purchase-history data and a random anonymous App User ID generated by its SDK to validate transactions and return Pro entitlement status. SonicHz does not provide RevenueCat with an email address or Apple Account credentials and has no account system that links this anonymous ID to a person's identity. SonicHz does not send microphone audio, motion-sensor readings, the app's saved language selection, saved tone/sleep/volume preferences, or local cleaning history. The system locale is added by the SDK from the device's preferred language. Screen-view and UI-interaction autocapture, Session Replay, and user identification are disabled.
+        </div>
+
+        <h2>1. Device Permissions &amp; On-Device Processing</h2>
+        <p>SonicHz accesses the following system inputs solely on-device when you actively trigger the corresponding feature:</p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Permission / Category</th>
+                <th>Module</th>
+                <th>Purpose</th>
+                <th>Storage &amp; Sharing</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td data-label="Permission / Category"><strong>Microphone Audio Stream</strong><br /><code>NSMicrophoneUsageDescription</code></td>
+                <td data-label="Module">Analyze (Live Spectrum &amp; Pitch)</td>
+                <td data-label="Purpose">Computes real-time FFT magnitude and dominant frequency solely in memory after you tap to start spectrum analysis.</td>
+                <td data-label="Storage &amp; Sharing">Memory-only real-time processing; never recorded, saved, or uploaded.</td>
+              </tr>
+              <tr>
+                <td data-label="Permission / Category"><strong>Motion Sensors</strong><br /><code>NSMotionUsageDescription</code></td>
+                <td data-label="Module">Cleaner (Speaker Orientation)</td>
+                <td data-label="Purpose">Reads device gravity via <code>CoreMotion</code> strictly to check whether the bottom speaker faces downward during cleaner sweeps.</td>
+                <td data-label="Storage &amp; Sharing">In-memory only during active session; never stored or transmitted.</td>
+              </tr>
+              <tr>
+                <td data-label="Permission / Category"><strong>Audio Route &amp; Volume</strong><br /><code>AVAudioSession</code> / <code>MPVolumeView</code></td>
+                <td data-label="Module">Cleaner / Spatial Stage / Tone</td>
+                <td data-label="Purpose">Detects local audio output route (built-in speaker vs. wired/USB/Bluetooth headphones) and system volume to enforce headphone limits and off-ear prompts.</td>
+                <td data-label="Storage &amp; Sharing">Evaluated locally; never uploaded.</td>
+              </tr>
+              <tr>
+                <td data-label="Permission / Category"><strong>Local Preferences &amp; Run Log</strong><br /><code>UserDefaults</code></td>
+                <td data-label="Module">App-wide &amp; Settings</td>
+                <td data-label="Purpose">Stores language selection, onboarding flag, tone parameters, high-frequency limiter, anti-pop fade, haptics, cleaner duration/volume, sleep noise/timer state, last prompted review version, and up to 30 local completed cleaner entries.</td>
+                <td data-label="Storage &amp; Sharing">Stored only inside your device's local sandbox; removed permanently when uninstalling SonicHz.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2>2. In-App Purchases &amp; Subscriptions</h2>
+        <ul>
+          <li>SonicHz offers auto-renewable Pro plans (<code>com.sleepcleanwater.weeklyFree</code>, <code>com.sleepcleanwater.year</code>) and honors legacy non-consumable lifetime access (<code>app.fieldtone.benchkit</code>).</li>
+          <li>Apple App Store (StoreKit 2) processes billing, renewals, and refunds. RevenueCat loads Apple products and transaction information, handles purchases/restores, and verifies entitlement status. SonicHz grants Pro access based on RevenueCat's <code>pro</code> entitlement.</li>
+          <li>RevenueCat receives transaction/purchase-history information and its SDK-generated random anonymous App User ID for receipt validation, subscription status, and service analytics. SonicHz does not receive or store Apple Account credentials, billing details, or payment information, and has no account system that links the anonymous ID to your identity. After an upgrade from an older StoreKit 2 version, the app checks for a current legacy transaction on the device and syncs it to RevenueCat once at first launch; RevenueCat handles entitlement checks and restores afterwards.</li>
+        </ul>
+
+        <h2>3. Third-Party SDKs, Tracking &amp; Advertising</h2>
+        <ul>
+          <li><strong>PostHog product analytics</strong>: PostHog receives the lifecycle, module-open, button-tap, audio-playback, microphone-permission, subscription purchase/restore, and cleaner-playback events above, plus a pseudonymous identifier, app/system version, device type, system locale, time zone, screen dimensions, network connection type, and network metadata needed to connect to its service. See <a href="https://posthog.com/privacy">PostHog's Privacy Policy</a>. This version does not call the user-identification API.</li>
+          <li><strong>RevenueCat subscription SDK</strong>: RevenueCat receives Apple transaction/purchase-history information and its SDK-generated random anonymous App User ID for receipt validation, the <code>pro</code> entitlement status, and service analytics. SonicHz has no sign-in and does not provide the SDK with an email address or Apple Account information. See <a href="https://www.revenuecat.com/docs/platform-resources/apple-platform-resources/apple-app-privacy">RevenueCat's Apple privacy disclosure guide</a>.</li>
+          <li><strong>No cross-app tracking (<code>NSPrivacyTracking = false</code>)</strong>: SonicHz does not access IDFA or use data for cross-app or cross-site advertising tracking, and does not sell data to data brokers.</li>
+          <li><strong>Disabled collection features</strong>: Screen-view and UI-interaction autocapture, Session Replay, surveys, and feature-flag preloading are disabled. Microphone audio, motion-sensor data, saved app preferences, and local cleaning history are not sent.</li>
+        </ul>
+
+        <h2>4. Retention &amp; Your Privacy Rights</h2>
+        <ul>
+          <li><strong>Retention &amp; Deletion</strong>: SonicHz has no account system or developer-operated analytics server. PostHog processes and retains transmitted events according to project settings and applicable policies; RevenueCat processes transaction and subscription-status records under its service policies. Unsent SDK queue items, random identifiers, preferences, and local run logs stay in the app sandbox and are removed when you uninstall SonicHz. Uninstalling does not remove records already sent to PostHog or RevenueCat; because the RevenueCat ID is anonymous, uninstalling alone cannot request deletion of its server-side record.</li>
+          <li><strong>Permission Controls</strong>: Revoke Microphone or Motion access anytime under <strong>iOS Settings &gt; Privacy &amp; Security</strong>.</li>
+          <li><strong>Analytics Controls &amp; Statutory Rights</strong>: This version has no in-app analytics control. For questions or requests concerning transmitted analytics records, contact us below; we will process requests through the PostHog project where applicable and where records can be located.</li>
+        </ul>
+
+        <h2>5. Children's Privacy</h2>
+        <p>SonicHz does not maintain user accounts or knowingly collect personal information from children under 13 (or higher applicable local age).</p>
+
+        <h2>6. Updates &amp; Contact</h2>
+        <p>If future releases change the data collected or its processing, this Policy will be updated before taking effect.</p>
+        <ul>
+          <li><strong>Developer / Operator</strong>: QiaoWeiWei</li>
+          <li><strong>Email</strong>: 769221480@qq.com</li>
+          <li><strong>Website</strong>: <a href="https://guogee.github.io/">https://guogee.github.io/</a></li>
+        </ul>
+      </article>
+    </main>
+
+    <p class="footer-note">SonicHz · Privacy Policy</p>
+  </div>
+
+  <script>
+    (function () {
+      var btns = document.querySelectorAll('[data-switch]');
+      var articles = document.querySelectorAll('[data-lang]');
+      var termsNav = document.getElementById('termsNavLink');
+      var supportNav = document.getElementById('supportNavLink');
+      function setLang(lang) {
+        articles.forEach(function (el) {
+          el.classList.toggle('visible', el.getAttribute('data-lang') === lang);
+        });
+        btns.forEach(function (b) {
+          b.classList.toggle('active', b.getAttribute('data-switch') === lang);
+        });
+        document.documentElement.lang = lang === 'en' ? 'en' : 'zh-Hans';
+        termsNav.textContent = lang === 'en' ? 'Terms of Service' : '用户协议';
+        termsNav.href = './terms.html?lang=' + lang;
+        supportNav.textContent = lang === 'en' ? 'Support' : '技术支持';
+        supportNav.href = './support.html?lang=' + (lang === 'en' ? 'en' : 'zh-Hans');
+      }
+      btns.forEach(function (b) {
+        b.addEventListener('click', function () { setLang(b.getAttribute('data-switch')); });
+      });
+      var q = new URLSearchParams(location.search).get('lang');
+      if (q === 'en' || q === 'zh') {
+        setLang(q);
+      } else if ((navigator.language || '').toLowerCase().indexOf('zh') !== 0) {
+        setLang('en');
+      }
+    })();
+  </script>
+</body>
+</html>
