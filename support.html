@@ -59,10 +59,9 @@
     details p { padding: 0 16px 16px; color: var(--muted); }
     .safety { padding: 18px 20px; border-inline-start: 4px solid var(--accent); border-radius: 12px; background: #eef8fb; }
     .safety h2 { font-size: 17px; }
-    .safety p, .footer { color: var(--muted); }
+    .safety p { color: var(--muted); }
     footer { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 18px; padding: 18px clamp(18px, 4vw, 32px) 24px; border-top: 1px solid var(--line); font-size: 14px; }
     .legal-links { display: flex; flex-wrap: wrap; gap: 8px 18px; }
-    .footer { width: 100%; font-size: 12px; }
     [dir="rtl"] body { text-align: right; }
     [dir="rtl"] .eyebrow { letter-spacing: 0; }
     [dir="rtl"] .safety { border-inline-start: 0; border-inline-end: 4px solid var(--accent); }
@@ -135,12 +134,11 @@
           <a id="privacyLink" href="./privacy.html?lang=en">Privacy Policy</a>
           <a id="termsLink" href="./terms.html?lang=en">Terms of Service</a>
         </div>
-        <p class="footer" id="footerText"></p>
       </footer>
     </main>
   </div>
   <script>
-    // Add a monitored email address here before publishing. No server or form endpoint is used.
+    // Keep this set to an inbox that is monitored. The page only opens the user's email app.
     const SUPPORT_EMAIL = "769221480@qq.com";
     function resolveLocale(requested, browserLocales, supported) {
       const candidates = [requested, ...(browserLocales || [])].filter(Boolean);
@@ -186,7 +184,6 @@
       document.getElementById("faqTitle").textContent = copy.faqTitle;
       document.getElementById("safetyTitle").textContent = copy.safetyTitle;
       document.getElementById("safetyText").textContent = copy.safetyText;
-      document.getElementById("footerText").textContent = copy.footer;
       addTextList(document.getElementById("detailsList"), copy.details);
 
       const faqList = document.getElementById("faqList");
