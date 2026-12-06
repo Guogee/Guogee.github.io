@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-Hans">
+<html lang="en">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -63,7 +63,7 @@
       align-items: center;
       gap: 8px;
     }
-    .nav-link, .lang-btn {
+    .lang-btn {
       appearance: none;
       border: 1px solid var(--border);
       background: rgba(255, 255, 255, 0.85);
@@ -190,23 +190,21 @@
         <span>SonicHz</span>
       </div>
       <div class="actions">
-        <a class="nav-link" href="./terms.html" id="termsNavLink">用户协议</a>
-        <a class="nav-link" href="./support.html?lang=zh-Hans" id="supportNavLink">技术支持</a>
-        <button class="lang-btn active" type="button" data-switch="zh">中文</button>
-        <button class="lang-btn" type="button" data-switch="en">English</button>
+        <button class="lang-btn" type="button" data-switch="zh" lang="zh-Hans" aria-pressed="false">中文</button>
+        <button class="lang-btn active" type="button" data-switch="en" lang="en" aria-pressed="true">English</button>
       </div>
     </header>
 
     <main class="card">
-      <article data-lang="zh" class="visible">
+      <article data-lang="zh">
         <h1>隐私政策</h1>
         <div class="meta">
-          生效日期：2026 年 11 月 23 日 · 最近更新：2026 年 11 月 29 日<br />
+          生效日期：2026 年 11 月 23 日 · 最近更新：2026 年 12 月 6 日<br />
           适用应用：SonicHz（iOS，Bundle ID：<code>com.qiaoweiwei.sleepcleanwater</code>）· 运营主体 / 开发者：QiaoWeiWei
         </div>
 
         <div class="summary-box">
-          SonicHz 遵循<strong>数据最小化</strong>原则：本版本不要求登录，也不会通过应用自动收集姓名、邮箱等身份资料。若您主动向技术支持邮箱发送邮件，我们会收到发件邮箱地址、邮件正文、附件及您自愿提供的诊断信息，仅用于答复和处理支持请求；应用不会自动代您发送这些内容。邮件可能由您和收件方使用的邮件服务提供商按各自隐私条款传输和处理。请勿发送密码、支付凭证或其他不必要的敏感信息。应用使用 PostHog 产品分析，记录应用安装、更新、启动与前后台生命周期事件，以及您主动开始清理播放时的清理模式、预览或完整播放类型、扬声器或耳机目标和播放时长。打开功能模块或点击应用按钮时，App 还会记录固定的模块名称和按钮 ID；播放、麦克风权限、订阅购买和恢复操作的结果也会分别记录。这些手动事件不包含本地化按钮文案或用户输入。PostHog SDK 会附加随机生成的伪名标识符、应用/系统版本、设备类型、设备系统地区、时区、屏幕尺寸和网络连接类型等技术上下文；连接请求也会向 PostHog 服务端暴露 IP 地址等网络元数据。数据发送至 PostHog 美国数据端（<code>https://us.i.posthog.com</code>）。应用还集成 RevenueCat 管理应用内购买和订阅权益；RevenueCat 会处理 Apple 交易/购买记录和 SDK 自动生成的随机匿名 App User ID，以验证交易并返回 Pro 权益状态。应用不向 RevenueCat 提供邮箱或 Apple 账户凭据，也没有自有账号将该匿名 ID 关联到个人身份。应用不会发送麦克风音频、运动传感器读数、本应用内保存的语言选择、调频/睡眠/音量偏好或本地清理历史；SDK 自动附加的地区信息来自设备系统首选语言；页面浏览、界面交互自动捕获、Session Replay 和用户登录识别均已关闭。
+          SonicHz 遵循<strong>数据最小化</strong>原则：本版本不要求登录，也不会通过应用自动收集姓名、邮箱等身份资料。若您主动向技术支持邮箱发送邮件，我们会收到发件邮箱地址、邮件正文、附件及您自愿提供的诊断信息，仅用于答复和处理支持请求；应用不会自动代您发送这些内容。邮件可能由您和收件方使用的邮件服务提供商按各自隐私条款传输和处理。请勿发送密码、支付凭证或其他不必要的敏感信息。应用使用 PostHog 产品分析，记录应用安装、更新、启动与前后台生命周期事件，以及您主动开始清理播放时的清理模式、预览或完整播放类型、扬声器或耳机目标和播放时长。打开功能模块或点击应用按钮时，App 还会记录固定的模块名称和按钮 ID；播放、麦克风权限、订阅购买和恢复操作的结果也会分别记录。这些手动事件不包含本地化按钮文案或用户输入。PostHog SDK 会附加随机生成的伪名标识符、应用/系统版本、设备类型、设备系统地区、时区、屏幕尺寸和网络连接类型等技术上下文；连接请求也会向 PostHog 服务端暴露 IP 地址等网络元数据。本 App 已关闭 PostHog 基于 IP 推算城市、地区、邮编和近似坐标的 GeoIP 增强；PostHog 仍会接收传递请求所需的 IP 地址。数据发送至 PostHog 美国数据端（<code>https://us.i.posthog.com</code>）。应用还集成 RevenueCat 管理应用内购买和订阅权益；RevenueCat 会处理 Apple 交易/购买记录和 SDK 自动生成的随机匿名 App User ID，以验证交易并返回 Pro 权益状态。应用不向 RevenueCat 提供邮箱或 Apple 账户凭据，也没有自有账号将该匿名 ID 关联到个人身份。应用不会发送麦克风音频、运动传感器读数、本应用内保存的语言选择、调频/睡眠/音量偏好或本地清理历史；SDK 自动附加的地区信息来自设备系统首选语言；页面浏览、界面交互自动捕获、Session Replay 和用户登录识别均已关闭。
         </div>
 
         <h2>一、设备权限与本地数据处理</h2>
@@ -252,9 +250,9 @@
 
         <h2>二、应用内购买与订阅处理</h2>
         <ul>
-          <li>SonicHz 提供 Pro 自动续期订阅（<code>com.sleepcleanwater.weeklyFree</code>、<code>com.sleepcleanwater.year</code>）并支持历史非消耗型终身授权（<code>app.fieldtone.benchkit</code>）。</li>
+          <li>SonicHz 提供 Pro 自动续期订阅（<code>com.sleepcleanwater.weeklyFree</code>、<code>com.sleepcleanwater.year</code>）。</li>
           <li>付款、续费和退款由 <strong>Apple App Store（StoreKit 2）</strong> 处理；RevenueCat SDK 通过 Apple 商品和交易信息加载价格、购买/恢复交易，并验证权益状态。App 根据 RevenueCat 的 <code>pro</code> Entitlement 决定是否开放 Pro 功能。</li>
-          <li>RevenueCat 会接收交易/购买历史信息和其生成的随机匿名 App User ID，用于收据验证、订阅状态及服务分析。我们不会收集或存储您的 Apple 账户凭据、姓名、邮箱、账单地址或支付信息；应用没有自有账号，也不向 RevenueCat 传送可直接识别您身份的账号资料。旧版本 StoreKit 2 用户更新后，应用仅在首次启动时检查本机当前有效的旧交易并同步一次；以后权益查询和恢复购买均由 RevenueCat 处理。</li>
+          <li>RevenueCat 会接收交易/购买历史信息和其生成的随机匿名 App User ID，用于收据验证、订阅状态及服务分析。我们不会收集或存储您的 Apple 账户凭据、姓名、邮箱、账单地址或支付信息；应用没有自有账号，也不向 RevenueCat 传送可直接识别您身份的账号资料。升级后，应用可能检查设备上仍然有效的 App Store 交易并同步至 RevenueCat，以继续验证权益。RevenueCat 也处理后续权益查询和恢复购买。</li>
         </ul>
 
         <h2>三、第三方 SDK、追踪与广告声明</h2>
@@ -272,6 +270,9 @@
           <li><strong>分析控制与法定权利</strong>：当前版本没有应用内分析开关。如需咨询已发送的分析记录或提出访问/删除请求，请通过下方邮箱联系我们；我们会在适用法律允许且能够定位相关记录时，通过 PostHog 项目处理。</li>
         </ul>
 
+        <p><strong>如何提出请求</strong>：请发邮件说明您要访问或删除哪类数据。若涉及支持邮件，可提供原发件地址和大致发送日期；请勿发送密码、验证码或付款信息。我们可能需要您补充定位记录所需的最少信息。</p>
+        <p><strong>网站访问</strong>：本网站由 GitHub Pages 托管。GitHub 会为安全目的记录和保存访客 IP 地址。有关 GitHub 的处理方式，请参阅 <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub Pages 数据收集说明</a>。</p>
+
         <h2>五、未成年人保护</h2>
         <p>SonicHz 不面向 13 周岁（或当地法定更高年龄）以下未成年人提供独立账号或个人数据收集服务。若监护人有任何隐私疑问，请随时联系我们。</p>
 
@@ -279,20 +280,20 @@
         <p>如后续版本引入网络同步或诊断上报功能，我们将在变更生效前更新本政策并于应用内或版本说明中提示。</p>
         <ul>
           <li><strong>运营主体 / 开发者</strong>：QiaoWeiWei</li>
-          <li><strong>联系邮箱</strong>：769221480@qq.com</li>
+          <li><strong>联系邮箱</strong>：<a href="mailto:769221480@qq.com">769221480@qq.com</a></li>
           <li><strong>官方网站</strong>：<a href="https://guogee.github.io/">https://guogee.github.io/</a></li>
         </ul>
       </article>
 
-      <article data-lang="en">
+      <article data-lang="en" class="visible">
         <h1>Privacy Policy</h1>
         <div class="meta">
-          Effective Date: November 23, 2026 · Last Updated: November 29, 2026<br />
+          Effective Date: November 23, 2026 · Last Updated: December 6, 2026<br />
           App: SonicHz (iOS, Bundle ID: <code>com.qiaoweiwei.sleepcleanwater</code>) · Operator: QiaoWeiWei
         </div>
 
         <div class="summary-box">
-          SonicHz follows <strong>data minimization</strong>. This version requires no sign-in and does not automatically collect names, email addresses, or similar identity details through the app. If you choose to email support, we receive your sender address, message, attachments, and diagnostic details you choose to include, solely to respond to and handle your request; the app does not send this information automatically. Email services used by you and by the recipient mailbox provider may transmit or process the message under their own privacy terms. Do not send passwords, payment credentials, or other sensitive information that is not needed. SonicHz uses PostHog for product analytics, recording app installation, update, launch, and foreground/background lifecycle events, plus the cleaning mode, preview/full playback type, speaker/earbud target, and duration when you start a cleaning sound. The app also records stable module names and button IDs when you open feature modules or tap app controls, and separately records outcomes for playback, microphone permission, subscription purchase, and restore actions. These manual events do not include localized button labels or user-entered content. The SDK attaches a random pseudonymous identifier and technical context such as app/system version, device type, system locale, time zone, screen dimensions, and network connection type. Network requests expose connection metadata such as IP address to PostHog. Data is sent to PostHog's US endpoint (<code>https://us.i.posthog.com</code>). SonicHz also integrates RevenueCat to manage in-app purchases and subscription entitlements. RevenueCat processes Apple transaction/purchase-history data and a random anonymous App User ID generated by its SDK to validate transactions and return Pro entitlement status. SonicHz does not provide RevenueCat with an email address or Apple Account credentials and has no account system that links this anonymous ID to a person's identity. SonicHz does not send microphone audio, motion-sensor readings, the app's saved language selection, saved tone/sleep/volume preferences, or local cleaning history. The system locale is added by the SDK from the device's preferred language. Screen-view and UI-interaction autocapture, Session Replay, and user identification are disabled.
+          SonicHz follows <strong>data minimization</strong>. This version requires no sign-in and does not automatically collect names, email addresses, or similar identity details through the app. If you choose to email support, we receive your sender address, message, attachments, and diagnostic details you choose to include, solely to respond to and handle your request; the app does not send this information automatically. Email services used by you and by the recipient mailbox provider may transmit or process the message under their own privacy terms. Do not send passwords, payment credentials, or other sensitive information that is not needed. SonicHz uses PostHog for product analytics, recording app installation, update, launch, and foreground/background lifecycle events, plus the cleaning mode, preview/full playback type, speaker/earbud target, and duration when you start a cleaning sound. The app also records stable module names and button IDs when you open feature modules or tap app controls, and separately records outcomes for playback, microphone permission, subscription purchase, and restore actions. These manual events do not include localized button labels or user-entered content. The SDK attaches a random pseudonymous identifier and technical context such as app/system version, device type, system locale, time zone, screen dimensions, and network connection type. Network requests expose connection metadata such as IP address to PostHog. This app disables PostHog's IP-based GeoIP enrichment, so events do not include an approximate location inferred from your IP, such as a city, region, postal code, or coordinates. PostHog still receives the IP address needed to deliver requests. Data is sent to PostHog's US endpoint (<code>https://us.i.posthog.com</code>). SonicHz also integrates RevenueCat to manage in-app purchases and subscription entitlements. RevenueCat processes Apple transaction/purchase-history data and a random anonymous App User ID generated by its SDK to validate transactions and return Pro entitlement status. SonicHz does not provide RevenueCat with an email address or Apple Account credentials and has no account system that links this anonymous ID to a person's identity. SonicHz does not send microphone audio, motion-sensor readings, the app's saved language selection, saved tone/sleep/volume preferences, or local cleaning history. The system locale is added by the SDK from the device's preferred language. Screen-view and UI-interaction autocapture, Session Replay, and user identification are disabled.
         </div>
 
         <h2>1. Device Permissions &amp; On-Device Processing</h2>
@@ -338,9 +339,9 @@
 
         <h2>2. In-App Purchases &amp; Subscriptions</h2>
         <ul>
-          <li>SonicHz offers auto-renewable Pro plans (<code>com.sleepcleanwater.weeklyFree</code>, <code>com.sleepcleanwater.year</code>) and honors legacy non-consumable lifetime access (<code>app.fieldtone.benchkit</code>).</li>
+          <li>SonicHz offers auto-renewable Pro plans (<code>com.sleepcleanwater.weeklyFree</code>, <code>com.sleepcleanwater.year</code>).</li>
           <li>Apple App Store (StoreKit 2) processes billing, renewals, and refunds. RevenueCat loads Apple products and transaction information, handles purchases/restores, and verifies entitlement status. SonicHz grants Pro access based on RevenueCat's <code>pro</code> entitlement.</li>
-          <li>RevenueCat receives transaction/purchase-history information and its SDK-generated random anonymous App User ID for receipt validation, subscription status, and service analytics. SonicHz does not receive or store Apple Account credentials, billing details, or payment information, and has no account system that links the anonymous ID to your identity. After an upgrade from an older StoreKit 2 version, the app checks for a current legacy transaction on the device and syncs it to RevenueCat once at first launch; RevenueCat handles entitlement checks and restores afterwards.</li>
+          <li>RevenueCat receives transaction/purchase-history information and its SDK-generated random anonymous App User ID for receipt validation, subscription status, and service analytics. SonicHz does not receive or store Apple Account credentials, billing details, or payment information, and has no account system that links the anonymous ID to your identity. After an upgrade, the app may check for valid App Store transactions on your device and sync them to RevenueCat to verify access. RevenueCat also handles entitlement checks and restores.</li>
         </ul>
 
         <h2>3. Third-Party SDKs, Tracking &amp; Advertising</h2>
@@ -358,6 +359,9 @@
           <li><strong>Analytics Controls &amp; Statutory Rights</strong>: This version has no in-app analytics control. For questions or requests concerning transmitted analytics records, contact us below; we will process requests through the PostHog project where applicable and where records can be located.</li>
         </ul>
 
+        <p><strong>How to make a request</strong>: Email us with the type of data you want to access or delete. For support correspondence, you can include the original sender address and approximate date. Do not send passwords, verification codes, or payment information. We may ask for the minimum information needed to locate the records.</p>
+        <p><strong>Website visits</strong>: GitHub Pages hosts this site. GitHub logs and stores visitor IP addresses for security purposes. See the <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub Pages data collection notice</a>.</p>
+
         <h2>5. Children's Privacy</h2>
         <p>SonicHz does not maintain user accounts or knowingly collect personal information from children under 13 (or higher applicable local age).</p>
 
@@ -365,7 +369,7 @@
         <p>If future releases change the data collected or its processing, this Policy will be updated before taking effect.</p>
         <ul>
           <li><strong>Developer / Operator</strong>: QiaoWeiWei</li>
-          <li><strong>Email</strong>: 769221480@qq.com</li>
+          <li><strong>Email</strong>: <a href="mailto:769221480@qq.com">769221480@qq.com</a></li>
           <li><strong>Website</strong>: <a href="https://guogee.github.io/">https://guogee.github.io/</a></li>
         </ul>
       </article>
@@ -378,30 +382,22 @@
     (function () {
       var btns = document.querySelectorAll('[data-switch]');
       var articles = document.querySelectorAll('[data-lang]');
-      var termsNav = document.getElementById('termsNavLink');
-      var supportNav = document.getElementById('supportNavLink');
       function setLang(lang) {
         articles.forEach(function (el) {
           el.classList.toggle('visible', el.getAttribute('data-lang') === lang);
         });
         btns.forEach(function (b) {
-          b.classList.toggle('active', b.getAttribute('data-switch') === lang);
+          var selected = b.getAttribute('data-switch') === lang;
+          b.classList.toggle('active', selected);
+          b.setAttribute('aria-pressed', String(selected));
         });
         document.documentElement.lang = lang === 'en' ? 'en' : 'zh-Hans';
-        termsNav.textContent = lang === 'en' ? 'Terms of Service' : '用户协议';
-        termsNav.href = './terms.html?lang=' + lang;
-        supportNav.textContent = lang === 'en' ? 'Support' : '技术支持';
-        supportNav.href = './support.html?lang=' + (lang === 'en' ? 'en' : 'zh-Hans');
       }
       btns.forEach(function (b) {
         b.addEventListener('click', function () { setLang(b.getAttribute('data-switch')); });
       });
       var q = new URLSearchParams(location.search).get('lang');
-      if (q === 'en' || q === 'zh') {
-        setLang(q);
-      } else if ((navigator.language || '').toLowerCase().indexOf('zh') !== 0) {
-        setLang('en');
-      }
+      setLang(q === 'zh' || q === 'zh-Hans' ? 'zh' : 'en');
     })();
   </script>
 </body>

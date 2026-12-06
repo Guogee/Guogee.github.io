@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-Hans">
+<html lang="en">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -64,7 +64,7 @@
       align-items: center;
       gap: 8px;
     }
-    .nav-link, .lang-btn {
+    .lang-btn {
       appearance: none;
       border: 1px solid var(--border);
       background: rgba(255, 255, 255, 0.85);
@@ -148,22 +148,20 @@
         <span>SonicHz</span>
       </div>
       <div class="actions">
-        <a class="nav-link" href="./privacy.html" id="privacyNavLink">隐私政策</a>
-        <a class="nav-link" href="./support.html?lang=zh-Hans" id="supportNavLink">技术支持</a>
-        <button class="lang-btn active" type="button" data-switch="zh">中文</button>
-        <button class="lang-btn" type="button" data-switch="en">English</button>
+        <button class="lang-btn" type="button" data-switch="zh" lang="zh-Hans" aria-pressed="false">中文</button>
+        <button class="lang-btn active" type="button" data-switch="en" lang="en" aria-pressed="true">English</button>
       </div>
     </header>
 
     <main class="card">
-      <article data-lang="zh" class="visible">
+      <article data-lang="zh">
         <h1>用户协议</h1>
         <div class="meta">
-          生效日期：2026 年 11 月 19 日 · 最近更新：2026 年 11 月 29 日<br />
+          生效日期：2026 年 11 月 19 日 · 最近更新：2026 年 12 月 6 日<br />
           适用应用：SonicHz（iOS，Bundle ID：<code>com.qiaoweiwei.sleepcleanwater</code>）· 运营主体 / 开发者：QiaoWeiWei
         </div>
 
-        <p>欢迎使用 SonicHz。在您下载、安装、使用本应用或购买订阅前，请仔细阅读并理解本《用户协议》。您开始使用即视为已同意接受本协议及《隐私政策》的约束。</p>
+        <p>欢迎使用 SonicHz。在您下载、安装、使用本应用或购买订阅前，请仔细阅读并理解本《用户协议》。您开始使用即视为已同意接受本协议的约束。</p>
 
         <h2>一、服务内容与许可范围</h2>
         <ul>
@@ -188,7 +186,7 @@
 
         <h2>四、Pro 订阅、自动续费与退款规则</h2>
         <ul>
-          <li><strong>方案与标识</strong>：通过 Apple App Store 提供 <strong>SonicHz Pro 周订阅</strong>（<code>com.sleepcleanwater.weeklyFree</code>，符合资格者可享 3 天免费试用）及 <strong>SonicHz Pro 年订阅</strong>（<code>com.sleepcleanwater.year</code>），既有非消耗型终身授权用户（<code>app.fieldtone.benchkit</code>）可通过“恢复购买”保留权益。具体价格以 App Store 购买弹窗当地币种显示为准。</li>
+          <li><strong>方案与标识</strong>：通过 Apple App Store 提供 <strong>SonicHz Pro 周订阅</strong>（<code>com.sleepcleanwater.weeklyFree</code>，如 Apple 购买确认页显示您符合资格，可享 3 天免费试用）及 <strong>SonicHz Pro 年订阅</strong>（<code>com.sleepcleanwater.year</code>）。具体价格以 App Store 购买弹窗当地币种显示为准。</li>
           <li><strong>扣款与自动续期</strong>：确认购买后由您的 Apple ID 账户扣款；若含免费试用，未在试用结束前至少 <strong>24 小时</strong> 取消的，将在试用期满后自动转为付费周期。订阅将在当前周期结束前 24 小时内自动续期扣款，除非您至少提前 24 小时关闭自动续订。</li>
           <li><strong>管理、取消与恢复</strong>：可随时前往 iOS <strong>“设置” &gt; [Apple 账户] &gt; “订阅”</strong> 或应用内 <strong>“设置” &gt; “管理订阅”</strong> 取消自动续订；已扣费周期内权益持续有效至周期结束。重装或换机可点击“恢复购买”，由 Apple 提供交易记录并由 RevenueCat 验证和同步 Pro 权益。</li>
           <li><strong>退款申请</strong>：付款与退款均由 Apple 统一管理，请前往 <a href="https://reportaproblem.apple.com" target="_blank" rel="noopener noreferrer">reportaproblem.apple.com</a> 申请，开发者无法直接审批退款。</li>
@@ -211,19 +209,19 @@
         <p>本协议受中华人民共和国大陆地区现行法律管辖（不限制消费者依法享有的当地强制性保护权益）。如条款更新，我们将同步修改页面“最近更新”日期。</p>
         <ul>
           <li><strong>运营主体 / 开发者</strong>：QiaoWeiWei</li>
-          <li><strong>联系邮箱</strong>：769221480@qq.com</li>
+          <li><strong>联系邮箱</strong>：<a href="mailto:769221480@qq.com">769221480@qq.com</a></li>
           <li><strong>官方网站</strong>：<a href="https://guogee.github.io/">https://guogee.github.io/</a></li>
         </ul>
       </article>
 
-      <article data-lang="en">
+      <article data-lang="en" class="visible">
         <h1>Terms of Service</h1>
         <div class="meta">
-          Effective Date: November 19, 2026 · Last Updated: November 29, 2026<br />
+          Effective Date: November 19, 2026 · Last Updated: December 6, 2026<br />
           App: SonicHz (iOS, Bundle ID: <code>com.qiaoweiwei.sleepcleanwater</code>) · Operator / Developer: QiaoWeiWei
         </div>
 
-        <p>Welcome to SonicHz. By downloading, installing, accessing, or purchasing a subscription in SonicHz, you agree to be bound by these Terms of Service and our Privacy Policy.</p>
+        <p>Welcome to SonicHz. By downloading, installing, accessing, or purchasing a subscription in SonicHz, you agree to be bound by these Terms of Service.</p>
 
         <h2>1. Scope of Service &amp; Limited License</h2>
         <ul>
@@ -248,7 +246,7 @@
 
         <h2>4. Pro Subscriptions, Auto-Renewal &amp; Refunds</h2>
         <ul>
-          <li><strong>Plans</strong>: Offered through the Apple App Store — <strong>SonicHz Pro Weekly</strong> (<code>com.sleepcleanwater.weeklyFree</code>, eligible 3-day free trial) and <strong>SonicHz Pro Yearly</strong> (<code>com.sleepcleanwater.year</code>). Legacy non-consumable lifetime holders (<code>app.fieldtone.benchkit</code>) retain access via Restore Purchases. Exact pricing in local currency is displayed on Apple's checkout sheet.</li>
+          <li><strong>Plans</strong>: Offered through the Apple App Store — <strong>SonicHz Pro Weekly</strong> (<code>com.sleepcleanwater.weeklyFree</code>, 3-day free trial when shown as available to you on Apple’s checkout sheet) and <strong>SonicHz Pro Yearly</strong> (<code>com.sleepcleanwater.year</code>). Exact pricing in local currency is displayed on Apple's checkout sheet.</li>
           <li><strong>Billing &amp; Auto-Renewal</strong>: Payment is charged to your Apple ID Account upon purchase confirmation (or after any free trial unless canceled at least <strong>24 hours</strong> before trial end). Subscriptions automatically renew within 24 hours prior to the end of each period unless auto-renew is turned off at least 24 hours before period end.</li>
           <li><strong>Management &amp; Restore</strong>: Manage or cancel anytime in <strong>iOS Settings &gt; Apple Account &gt; Subscriptions</strong> or SonicHz <strong>Settings &gt; Manage Subscription</strong>. After reinstalling or changing devices, use <strong>Restore Purchases</strong>; Apple supplies the transaction record and RevenueCat verifies and syncs the Pro entitlement.</li>
           <li><strong>Refunds</strong>: Handled exclusively by Apple at <a href="https://reportaproblem.apple.com" target="_blank" rel="noopener noreferrer">reportaproblem.apple.com</a>.</li>
@@ -271,7 +269,7 @@
         <p>Governed by the laws of mainland China, without limiting mandatory local consumer protections.</p>
         <ul>
           <li><strong>Developer / Operator</strong>: QiaoWeiWei</li>
-          <li><strong>Email</strong>: 769221480@qq.com</li>
+          <li><strong>Email</strong>: <a href="mailto:769221480@qq.com">769221480@qq.com</a></li>
           <li><strong>Website</strong>: <a href="https://guogee.github.io/">https://guogee.github.io/</a></li>
         </ul>
       </article>
@@ -284,30 +282,22 @@
     (function () {
       var btns = document.querySelectorAll('[data-switch]');
       var articles = document.querySelectorAll('[data-lang]');
-      var privacyNav = document.getElementById('privacyNavLink');
-      var supportNav = document.getElementById('supportNavLink');
       function setLang(lang) {
         articles.forEach(function (el) {
           el.classList.toggle('visible', el.getAttribute('data-lang') === lang);
         });
         btns.forEach(function (b) {
-          b.classList.toggle('active', b.getAttribute('data-switch') === lang);
+          var selected = b.getAttribute('data-switch') === lang;
+          b.classList.toggle('active', selected);
+          b.setAttribute('aria-pressed', String(selected));
         });
         document.documentElement.lang = lang === 'en' ? 'en' : 'zh-Hans';
-        privacyNav.textContent = lang === 'en' ? 'Privacy Policy' : '隐私政策';
-        privacyNav.href = './privacy.html?lang=' + lang;
-        supportNav.textContent = lang === 'en' ? 'Support' : '技术支持';
-        supportNav.href = './support.html?lang=' + (lang === 'en' ? 'en' : 'zh-Hans');
       }
       btns.forEach(function (b) {
         b.addEventListener('click', function () { setLang(b.getAttribute('data-switch')); });
       });
       var q = new URLSearchParams(location.search).get('lang');
-      if (q === 'en' || q === 'zh') {
-        setLang(q);
-      } else if ((navigator.language || '').toLowerCase().indexOf('zh') !== 0) {
-        setLang('en');
-      }
+      setLang(q === 'zh' || q === 'zh-Hans' ? 'zh' : 'en');
     })();
   </script>
 </body>
